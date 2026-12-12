@@ -1,0 +1,223 @@
+/* csv,conf,v10 placeholder — plain CSS, no build step */
+
+@font-face {
+  font-family: "Dosis";
+  src: url("/fonts/dosis-regular-webfont.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Dosis";
+  src: url("/fonts/dosis-bold-webfont.woff") format("woff");
+  font-weight: 700;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Anaheim";
+  src: url("/fonts/anaheim-regular-webfont.woff") format("woff");
+  font-weight: 400;
+  font-display: swap;
+}
+
+:root {
+  --teal: #04C9D1;
+  --teal-dark: #039AA1;   /* hover / borders */
+  --teal-tint: #E6FAFB;   /* light section background */
+  --navy: #092332;        /* from the logo comma */
+  --navy-soft: #3B5361;
+  --paper: #FFFFFF;
+
+  --font-display: "Dosis", "Trebuchet MS", system-ui, sans-serif;
+  --font-body: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --wrap: 68rem;
+  --radius: 14px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--navy);
+  background: var(--paper);
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: var(--navy); text-decoration-color: var(--teal-dark); text-underline-offset: 3px; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+
+.skip {
+  position: absolute; left: -999px; top: 0;
+  background: var(--navy); color: var(--paper); padding: .5rem 1rem;
+}
+.skip:focus { left: 1rem; z-index: 10; }
+
+.wrap { width: min(100% - 2.5rem, var(--wrap)); margin-inline: auto; }
+.narrow { max-width: 42rem; }
+.center { text-align: center; }
+.muted { color: var(--navy-soft); }
+
+h1, h2 { font-family: var(--font-display); font-weight: 700; line-height: 1.1; margin: 0 0 1rem; }
+h2 { font-size: clamp(1.8rem, 4vw, 2.4rem); }
+
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background: var(--teal);
+  color: var(--navy);
+  padding: clamp(3rem, 8vw, 6rem) 0 clamp(3.5rem, 9vw, 7rem);
+}
+
+.hero .wrap { position: relative; z-index: 1; }
+
+.hero__logo {
+  width: 112px; height: 112px;
+  border-radius: 22px;
+  box-shadow: 0 0 0 3px var(--navy);
+  margin-bottom: 2rem;
+}
+
+.hero__title {
+  font-size: clamp(3.2rem, 12vw, 8rem);
+  letter-spacing: -0.01em;
+  margin-bottom: .5rem;
+}
+.hero__title .comma { color: var(--paper); }
+
+.hero__tagline {
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 3vw, 1.75rem);
+  margin: 0 0 2.5rem;
+  max-width: 30ch;
+}
+
+.date-card {
+  display: inline-block;
+  background: var(--navy);
+  color: var(--paper);
+  border-radius: var(--radius);
+  padding: 1.5rem 2rem 1.6rem;
+}
+.date-card p { margin: 0; }
+.date-card__label {
+  font-family: "Anaheim", var(--font-display);
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: .95rem;
+  color: var(--teal);
+}
+.date-card__date {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.15;
+  margin: .25rem 0 .15rem !important;
+}
+.date-card__place { font-size: 1.2rem; }
+
+/* ---------- Sections ---------- */
+
+.section { padding: clamp(3rem, 7vw, 5rem) 0; }
+
+.lede {
+  font-size: clamp(1.25rem, 2.4vw, 1.5rem);
+  line-height: 1.5;
+  margin-top: 0;
+}
+
+.cfp { background: var(--teal-tint); }
+
+.placeholder {
+  border: 2px dashed var(--teal-dark);
+  border-radius: var(--radius);
+  padding: 1.75rem 2rem;
+  max-width: 46rem;
+  background: var(--paper);
+}
+.placeholder p:last-child { margin-bottom: 0; }
+
+.badge {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: .85rem;
+  background: var(--teal);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: .3rem .9rem;
+}
+
+.button {
+  display: inline-block;
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.15rem;
+  text-decoration: none;
+  background: var(--navy);
+  color: var(--paper);
+  border-radius: 999px;
+  padding: .8rem 1.8rem;
+  margin-top: .5rem;
+  transition: background .15s ease, color .15s ease;
+}
+.button:hover { background: var(--teal); color: var(--navy); }
+
+/* ---------- Committee ---------- */
+
+.people {
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0 2rem;
+}
+.person {
+  display: flex;
+  flex-direction: column;
+  padding: .9rem 0;
+  border-top: 2px solid var(--teal);
+}
+.person__name { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; line-height: 1.3; }
+.person__org { color: var(--navy-soft); font-size: 1rem; }
+.person--tbc .person__name,
+.person--tbc .person__org { opacity: .55; }
+
+/* ---------- Community ---------- */
+
+.community { background: var(--teal); }
+
+/* ---------- Footer ---------- */
+
+.footer {
+  background: var(--navy);
+  color: #C9D6DD;
+  padding: 3rem 0;
+  font-size: 1rem;
+}
+.footer a { color: var(--paper); text-decoration-color: var(--teal); }
+.footer__label {
+  font-family: "Anaheim", var(--font-display);
+  text-transform: uppercase; letter-spacing: .15em;
+  color: var(--teal); margin: 0 0 .75rem;
+}
+.past {
+  list-style: none; margin: 0 0 2rem; padding: 0;
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem;
+}
+.footer__small { margin: 0; font-size: .9rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
