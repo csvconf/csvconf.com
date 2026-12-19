@@ -3,6 +3,7 @@ layout: default
 title: csv,conf Code of Conduct
 permalink: /coc/
 ---
+Updated on 19 December 2026
 
 This page contains information about:
 
@@ -35,7 +36,7 @@ If a participant engages in harassing behavior, the conference organisers may ta
 
 If you are being harassed, notice that someone else is being harassed, or have any other concerns, please contact the csv,conf Safety Officer as soon as possible using the method outlined below. We will handle all reports with discretion, and you can report anonymously if you wish. The Safety Officer is Tricia Govindasamy.
 
-**Report**: Please use this [form](https://forms.gle/pJZVxjk7bxCsUpJKA) to file a report. You can fill out the form in English or Spanish. The Safety Officer will fully investigate your report. You may chose to report anonymously through this form.
+**Report**: Please use this [form](https://docs.google.com/forms/d/e/1FAIpQLSdIV3Nhizmi-4dvVuPld-mrOq-HurIwluOD4cKJyBcHkpum6g/viewform) to file a report. You can fill out the form in English or Spanish. The Safety Officer will fully investigate your report. You may chose to report anonymously through this form.
 
 In your report, please do your best to include:
 
